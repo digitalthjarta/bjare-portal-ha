@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bjäre Fiber Säsong",
+        "description": "Skicka för att försöka igen."
+      },
+      "confirm": {
+        "title": "Bjäre Fiber Säsong",
+        "description": "Hittade anslutningen på **{address}** (adress-ID {access_id}). Vill du lägga till den?"
+      }
+    },
+    "error": {
+      "not_identified": "Portalen kunde inte identifiera anslutningen. Home Assistant måste gå ut på internet via Bjäre-fibern i huset (ingen VPN).",
+      "cannot_connect": "Kunde inte nå portal.bjarekraft.se.",
+      "not_verified": "Bjäre Kraft har inte godkänt adressen än. Ring kundservice på 0431-44 99 00.",
+      "not_prepaid": "Anslutningen har inte Fibersurf Säsong (den omställbara 100/100-tjänsten)."
+    },
+    "abort": {
+      "already_configured": "Anslutningen är redan tillagd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Inställningar",
+        "data": {
+          "default_days": "Antal dagar med hög hastighet vid påslag"
+        },
+        "data_description": {
+          "default_days": "Används när hög hastighet slås på utan slutdatum, till exempel från Apple Home. Begränsas till antalet dagar kvar på abonnemanget."
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "high_speed": { "name": "Hög hastighet" }
+    },
+    "date": {
+      "end_date": { "name": "Hög hastighet t.o.m." }
+    },
+    "sensor": {
+      "days_left": { "name": "Dagar kvar" },
+      "deactivate_date": { "name": "Avaktiveras" }
+    }
+  }
+}

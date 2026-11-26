@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bjäre Fiber Säsong",
+        "description": "Submit to try again."
+      },
+      "confirm": {
+        "title": "Bjäre Fiber Säsong",
+        "description": "Found the connection at **{address}** (access ID {access_id}). Add it?"
+      }
+    },
+    "error": {
+      "not_identified": "The portal could not identify the connection. Home Assistant must be connected to the internet through the Bjäre fiber in the house (no VPN).",
+      "cannot_connect": "Could not reach portal.bjarekraft.se.",
+      "not_verified": "Bjäre Kraft has not verified this address yet. Call customer service on 0431-44 99 00.",
+      "not_prepaid": "This connection does not have Fibersurf Säsong (the switchable 100/100 service)."
+    },
+    "abort": {
+      "already_configured": "This connection is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Settings",
+        "data": {
+          "default_days": "Days of high speed when turned on"
+        },
+        "data_description": {
+          "default_days": "Used when high speed is turned on without an end date, for example from Apple Home. Capped at the days left on the subscription."
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "high_speed": { "name": "High speed" }
+    },
+    "date": {
+      "end_date": { "name": "High speed until" }
+    },
+    "sensor": {
+      "days_left": { "name": "Days left" },
+      "deactivate_date": { "name": "Deactivates" }
+    }
+  }
+}
